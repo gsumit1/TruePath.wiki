@@ -20,12 +20,12 @@ We need to find the XPath of the Username field.
 ![](https://qph.fs.quoracdn.net/main-qimg-c51f820897cbcdc30b06877dc4625c0a)
 
 
-We can create the XPath of the textbox field with reference of the static field which has the low chance to breakdown in the long run.
+We can create the XPath of the textbox field with reference to the static field which has the low chance of the breakdown in the long run.
 
-In this case, the static field would be Login into Twitter label.
+In this case, the static field would be Login to the Twitter label.
 
-https://qph.fs.quoracdn.net/main-qimg-c4fdfb96a00a10173f1e3cfb5f20ae75
+![](https://qph.fs.quoracdn.net/main-qimg-c4fdfb96a00a10173f1e3cfb5f20ae75)
 
-You can instantly get the relative XPath of the label using the TruePath as shown above. Now click on the XPath menu item, it is then shows up a popup to select XPath with option as Normal or Page Object XPath. Assume we copy the normal XPath.
+You can instantly get the relative XPath of the label using the TruePath as shown above. Now click on the XPath menu item, it then shows up a popup to select XPath with an option as Normal or Page Object XPath. Assume we copy the normal XPath.
 
-https://qph.fs.quoracdn.net/main-qimg-99d295fa4b3d37f3dbb099a6aa71b0fb
+![](https://qph.fs.quoracdn.net/main-qimg-99d295fa4b3d37f3dbb099a6aa71b0fb)
