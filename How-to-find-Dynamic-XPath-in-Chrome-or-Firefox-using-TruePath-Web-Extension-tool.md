@@ -12,7 +12,8 @@ Using the TruePath web extension tool, one can easily find XPath in Chrome or Fi
 * Unique XPath,
 * The capability to generate the XPath using text value,
 * Easily use as Selenium locator, Selenium Page Object locator or Serenity Page Object locator.
-* How Can TruePath help You Finding Dynamic XPath?
+
+**How Can TruePath help You Finding Dynamic XPath?**
 
 Assume the username field of the Twitter Login page have the dynamic attributes and we can’t simply create XPath for it.
 We need to find the XPath of the Username field.
