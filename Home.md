@@ -1,6 +1,4 @@
-Welcome to the TruePath wiki!
-
-### TruePath dynamically generates relative XPath on right click on a web page and display all the XPath as the menu items.
+### [TruePath](https://addons.mozilla.org/en-US/firefox/addon/truepath/) dynamically generates relative XPath on right click on a web page and display all the XPath as the menu items.
 
 TruePath helps you in the creation of Dynamic XPath, Relative XPath, Unique XPath as well as Index XPath.
 
