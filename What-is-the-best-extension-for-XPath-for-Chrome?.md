@@ -18,5 +18,18 @@ Since the TruePath generates multiple relative XPath and provides the option to 
 
 In case, the target element is from iFrame, then it will show you the iFrame URL.
 
+### TruePath Supports:
+
+* Page Object XPath,
+* Relative XPath,
+* Normal XPath format,
+* XPath in iFrame,
+* XPath in Frame,
+* Indexed XPath,
+* Multiple options for the XPath,
+* Unique XPath,
+* The capability to generate the XPath using text value,
+* Easily use as Selenium locator, Selenium Page Object locator or Serenity Page Object locator.
+
 [Video Reference](https://www.youtube.com/watch?v=Z_0q56O94Yk)
 
